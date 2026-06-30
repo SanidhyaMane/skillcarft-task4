@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✍️ My Tasks</h1>
+            <div class="stats" id="stats">
+                <span id="task-count">0 tasks</span>
+            </div>
+        </header>
+
+        <div class="add-task">
+            <input type="text" id="task-input" placeholder="What needs to be done?">
+            <input type="datetime-local" id="due-date">
+            <button id="add-btn">Add Task</button>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <ul class="task-list" id="task-list"></ul>
+
+        <div class="footer">
+            <button id="clear-completed" class="btn-secondary">Clear Completed</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
